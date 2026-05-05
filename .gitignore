@@ -1,0 +1,51 @@
+# ---------------------------------------------------------------
+# Keil MDK-ARM build artifacts
+# ---------------------------------------------------------------
+MDK-ARM/F411_RC_ppm/
+MDK-ARM/DebugConfig/
+MDK-ARM/RTE/_*/
+*.axf
+*.hex
+*.bin
+*.elf
+*.map
+*.lst
+*.lnp
+*.sct
+*.htm
+*.o
+*.d
+*.crf
+*.i
+*.iex
+*.dep
+*.bak
+*.tra
+*.build_log.htm
+
+# Keil user-specific settings (keep .uvprojx which defines the project)
+*.uvoptx
+*.uvguix.*
+
+# ---------------------------------------------------------------
+# STM32CubeIDE
+# ---------------------------------------------------------------
+*.launch
+Debug/
+Release/
+
+# ---------------------------------------------------------------
+# VS Code / IntelliSense
+# ---------------------------------------------------------------
+.vscode/
+.cache/
+compile_commands.json
+
+# ---------------------------------------------------------------
+# OS / editor noise
+# ---------------------------------------------------------------
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*.tmp
